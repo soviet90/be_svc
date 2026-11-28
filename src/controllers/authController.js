@@ -4,7 +4,7 @@ export const login = async (request) => {
 
         const user = { id: 1, username: "admin" }; // Mock user object for demonstration
 
-        const token = request.server.jwt.sign({
+        const token = request.server.jwt.sign({ 
             id: user.id,
             username: user.username
         }, {
