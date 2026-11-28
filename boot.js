@@ -13,8 +13,7 @@ fastify.decorate("authenticate", async (request, reply) => {
     try {
         await request.jwtVerify();
     } catch (err) {
-        console.error(err);
-        reply.status(401).send({ error: "Unauthorized" });
+        return reply.code(401).send({ error: "Unauthorized", details: err.message });
     }
 });
 
