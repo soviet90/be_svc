@@ -1,5 +1,13 @@
 {
   "dependencies": {
-    "init": "^0.1.2"
+    "@fastify/jwt": "^10.2.9",
+    "dotenv": "^18.0.10",
+    "fastify": "^5.12.8",
+    "init": "^0.1.2",
+    "mongoose": "^9.5.0"
+  },
+  "scripts": {
+    "start": "node boot.js",
+    "dev": "nodemon boot.js"
   }
 }
